@@ -12,7 +12,7 @@ Email Me 👉 ✉️ **maliksaifali572@gamil.com** For Collaboration/Project or 
 - 😄 **Pronouns:** Saif Sir
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
-## 🔗 I am a Content Creator. 😊😊
+## 🔗 I am a Web Developer. 😊😊
 
 
 ## 🌐 Socials:
