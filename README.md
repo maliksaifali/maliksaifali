@@ -5,18 +5,18 @@
 
 Email Me 👉 ✉️ **maliksaifali572@gamil.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Youtube Automation
+- 🔭 **I’m currently working on:** Full Stack Web Developer && Ai Automations
 - 🌱 **I’m currently learning:** Information Technology
 - 👯 **I’m looking to collaborate on:** App development
 - 📫 **How to reach me:** maliksaifali572@gamil.com
 - 😄 **Pronouns:** Saif Sir
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
-## 🔗 I am a Web Developer. 😊😊
+## 🔗 I am a Full Stack Web Developer . 
 
 
 ## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=61573595926808) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maliksaifali572@gmail.com) 
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=61573595926808) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maliksaifali572@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saifali/)
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
